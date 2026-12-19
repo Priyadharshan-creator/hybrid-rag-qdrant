@@ -1,0 +1,19 @@
+services:
+  qdrant:
+    image: qdrant/qdrant
+    ports: ["6333:6333", "6334:6334"]
+    volumes: ["qdrant_data:/qdrant/storage"]
+  api:
+    build: .
+    environment:
+      QDRANT_URL: http://qdrant:6333
+      DENSE_BACKEND: ${DENSE_BACKEND:-auto}
+      RERANK_BACKEND: ${RERANK_BACKEND:-auto}
+      LLM_BACKEND: ${LLM_BACKEND:-extractive}
+      LLM_BASE_URL: ${LLM_BASE_URL:-http://host.docker.internal:4000}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+    ports: ["8001:8000"]
+    depends_on: [qdrant]
+    extra_hosts: ["host.docker.internal:host-gateway"]
+volumes:
+  qdrant_data:

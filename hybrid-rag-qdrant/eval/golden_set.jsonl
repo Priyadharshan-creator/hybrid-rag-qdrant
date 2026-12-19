@@ -1,0 +1,15 @@
+{"id":"q01","question":"What does error E-4021 mean?","expected_doc":"router_x200_manual","expected_substring":"could not obtain an IP address","tag":"exact_term","should_abstain":false}
+{"id":"q02","question":"Which error code means the firmware update failed?","expected_doc":"router_x200_manual","expected_substring":"firmware update failed","tag":"exact_term","should_abstain":false}
+{"id":"q03","question":"How long do I have to send back an item for a full refund?","expected_doc":"acme_returns_policy","expected_substring":"within 30 days of delivery","tag":"paraphrase","should_abstain":false}
+{"id":"q04","question":"How quickly will my money be returned after the return is inspected?","expected_doc":"acme_returns_policy","expected_substring":"within 7 business days","tag":"paraphrase","should_abstain":false}
+{"id":"q05","question":"What should I do if my order arrives broken?","expected_doc":"acme_returns_policy","expected_substring":"contact support within 48 hours","tag":"paraphrase","should_abstain":false}
+{"id":"q06","question":"How many days do Gold loyalty members get to return products?","expected_doc":"acme_returns_policy","expected_substring":"60 days","tag":"exact_term","should_abstain":false}
+{"id":"q07","question":"How do I factory reset the X200 and how long do I hold the pin?","expected_doc":"router_x200_manual","expected_substring":"hold the reset pin for 12 seconds","tag":"multi_part","should_abstain":false}
+{"id":"q08","question":"What is the warranty length for the router?","expected_doc":"router_x200_manual","expected_substring":"two year limited warranty","tag":"paraphrase","should_abstain":false}
+{"id":"q09","question":"How big a solar system does a home using 900 kWh per month need?","expected_doc":"solar_panel_guide","expected_substring":"6 kilowatt system","tag":"exact_term","should_abstain":false}
+{"id":"q10","question":"How often should solar panels be cleaned?","expected_doc":"solar_panel_guide","expected_substring":"cleaned twice a year","tag":"paraphrase","should_abstain":false}
+{"id":"q11","question":"What type of battery is popular for storing home solar energy?","expected_doc":"solar_panel_guide","expected_substring":"Lithium iron phosphate","tag":"paraphrase","should_abstain":false}
+{"id":"q12","question":"What does a solid red light on the router indicate?","expected_doc":"router_x200_manual","expected_substring":"hardware fault","tag":"paraphrase","should_abstain":false}
+{"id":"u01","question":"What is the CEO's salary at Acme?","expected_doc":null,"expected_substring":null,"tag":"unanswerable","should_abstain":true}
+{"id":"u02","question":"Does the Router X200 support Wi-Fi 7?","expected_doc":null,"expected_substring":null,"tag":"unanswerable","should_abstain":true}
+{"id":"u03","question":"Who won the football world cup in 2018?","expected_doc":null,"expected_substring":null,"tag":"unanswerable","should_abstain":true}

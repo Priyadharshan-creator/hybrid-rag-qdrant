@@ -1,0 +1,13 @@
+qdrant-client>=1.10
+fastapi
+uvicorn
+pydantic
+python-multipart
+openai
+pypdf
+python-docx
+streamlit
+pytest
+# Better quality (optional, downloads models on first run):
+# fastembed
+# sentence-transformers
